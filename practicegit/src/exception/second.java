@@ -3,7 +3,7 @@ package exception;
 public class second {
 
 	public static void main(String[] args) {
-		int money=100000;
+		int money=1000;
 		try
 		{
 			if(money<=90000)
@@ -17,7 +17,8 @@ public class second {
 		}
 		catch(Exception ex)
 		{
-			System.out.println(ex.getMessage());
+			//System.out.println(ex.getMessage());
+			ex.printStackTrace();
 		}
 		System.out.println("Hello");
 

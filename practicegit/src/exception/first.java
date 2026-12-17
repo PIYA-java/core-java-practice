@@ -3,7 +3,7 @@ package exception;
 public class first {
 
 	public static void main(String[] args) {
-		int age=21;
+		int age=12;
 		try
 		{
 			if (age<18)
